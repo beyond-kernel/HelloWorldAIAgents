@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "2coPmIcIsk4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rafan\\OneDrive\\Exemplos\\DotnetAgent\\HelloWorldAgents\\HelloWorldAgents.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.agents.ai\\1.0.0-preview.251002.1\\microsoft.agents.ai.1.0.0-preview.251002.1.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.agents.ai.abstractions\\1.0.0-preview.251002.1\\microsoft.agents.ai.abstractions.1.0.0-preview.251002.1.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.extensions.ai\\9.9.1\\microsoft.extensions.ai.9.9.1.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\9.9.1\\microsoft.extensions.ai.abstractions.9.9.1.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.extensions.ai.openai\\9.9.1-preview.1.25474.6\\microsoft.extensions.ai.openai.9.9.1-preview.1.25474.6.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\9.0.9\\microsoft.extensions.caching.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.9\\microsoft.extensions.logging.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.9\\microsoft.extensions.primitives.9.0.9.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\openai\\2.5.0\\openai.2.5.0.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\system.clientmodel\\1.6.1\\system.clientmodel.1.6.1.nupkg.sha512",
+    "C:\\Users\\rafan\\.nuget\\packages\\system.memory.data\\8.0.1\\system.memory.data.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
